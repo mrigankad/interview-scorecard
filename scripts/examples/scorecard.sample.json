@@ -1,0 +1,64 @@
+{
+  "role": "Data platform engineer",
+  "scale": {
+    "1": "Describes the topic in general terms, with no concrete example or number.",
+    "2": "Gives one example but cannot explain the trade-off or what they would change.",
+    "3": "Gives a specific example, names the trade-off and explains the choice they made.",
+    "4": "Gives a specific example with numbers, names the trade-off, and says what they would do differently."
+  },
+  "competencies": [
+    {"id": "pipeline-design", "group": "Technical craft", "name": "Designs data pipelines that survive change"},
+    {"id": "debugging", "group": "Technical craft", "name": "Finds the cause of a failure in a live system"},
+    {"id": "tradeoffs", "group": "Judgement", "name": "Chooses between options with stated reasons"},
+    {"id": "ownership", "group": "Ownership", "name": "Follows a problem through to a fixed state"},
+    {"id": "explaining", "group": "Communication", "name": "Explains a technical choice to a non-specialist"},
+    {"id": "stakeholders", "group": "Communication", "name": "Handles competing requests from several teams"}
+  ],
+  "interviews": [
+    {
+      "name": "Technical craft",
+      "group": "Technical craft",
+      "covers": ["pipeline-design", "debugging"],
+      "questions": [
+        {"text": "Walk me through a pipeline you designed that had to change after it shipped. What did you build to make the change cheap?", "competency": "pipeline-design", "good_looks_like": "Names the change, the schema or volume shift, and a specific design choice such as versioned schemas or idempotent loads."},
+        {"text": "Tell me about a production failure you tracked down. How did you narrow it from symptoms to cause?", "competency": "debugging", "good_looks_like": "Lists the signals checked in order, how each one ruled a cause in or out, and the final fix with its evidence."},
+        {"text": "If a nightly load starts running two hours late with no code change, what do you check first and why?", "competency": "debugging", "good_looks_like": "Checks upstream volume and job queueing before code, and names a way to tell the cases apart."}
+      ]
+    },
+    {
+      "name": "Judgement",
+      "group": "Judgement",
+      "covers": ["tradeoffs"],
+      "questions": [
+        {"text": "Describe a decision where you picked the less elegant option. What made it the right call?", "competency": "tradeoffs", "good_looks_like": "States both options, the constraint that decided it, and what the candidate accepted as the cost."},
+        {"text": "When two designs both meet the requirement, how do you choose between them?", "competency": "tradeoffs", "good_looks_like": "Names the criteria in order of weight, such as operating cost, team skill and reversibility, and says when it would stop."},
+        {"text": "Tell me about a time you were wrong about a trade-off. What changed your view?", "competency": "tradeoffs", "good_looks_like": "Describes the evidence that changed the view and how the candidate updated the decision rule, not only the code."}
+      ]
+    },
+    {
+      "name": "Ownership",
+      "group": "Ownership",
+      "covers": ["ownership"],
+      "questions": [
+        {"text": "Describe a problem nobody had assigned to you that you chose to fix. How did you decide it was yours?", "competency": "ownership", "good_looks_like": "Shows the problem was costing someone something, that the candidate checked it was not already handled, and that they closed it."},
+        {"text": "Tell me about a fix you shipped that did not solve the original problem. What did you do next?", "competency": "ownership", "good_looks_like": "Says how the gap was found, what was reopened, and how the candidate told the affected people."},
+        {"text": "What is a piece of work you handed over, and how did you check the next owner could run it?", "competency": "ownership", "good_looks_like": "Names the handover artefacts, such as a runbook or a test, and a specific check that the new owner did it alone."}
+      ]
+    },
+    {
+      "name": "Communication",
+      "group": "Communication",
+      "covers": ["explaining", "stakeholders"],
+      "questions": [
+        {"text": "Explain a technical choice you made to someone who does not work in engineering. What did they need to know?", "competency": "explaining", "good_looks_like": "Uses a concrete comparison, leaves out the mechanism, and states the business effect in one sentence."},
+        {"text": "Two teams ask for different things from the same dataset. What do you do?", "competency": "stakeholders", "good_looks_like": "Asks what each team needs the data for, looks for a shared shape, and names who decides if they still disagree."},
+        {"text": "Describe a time you said no to a request. How did the person react, and what happened next?", "competency": "stakeholders", "good_looks_like": "Gives the reason in terms of the other person's goal, offers an alternative, and reports the outcome honestly."}
+      ]
+    }
+  ],
+  "debrief": [
+    "Each interviewer writes and submits scores for their competencies before the debrief starts.",
+    "The debrief opens with the lowest and highest scores, and the evidence behind each.",
+    "Discussion can change a score only when new evidence is named; a stronger opinion is not evidence."
+  ]
+}

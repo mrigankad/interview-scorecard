@@ -1,0 +1,49 @@
+{
+  "role": "",
+  "scale": {
+    "1": "Poor answer.",
+    "2": "Partial answer.",
+    "3": "Good answer with some detail given."
+  },
+  "competencies": [
+    {"id": "debugging", "group": "Technical craft", "name": "Finds the cause of a failure"},
+    {"id": "tradeoffs", "group": "Judgement", "name": "Chooses between options"},
+    {"id": "ownership", "group": "Judgement", "name": "Follows problems through"},
+    {"id": "explaining", "group": "Communication", "name": ""}
+  ],
+  "interviews": [
+    {
+      "name": "Coding",
+      "group": "Technical craft",
+      "covers": ["debugging"],
+      "questions": [
+        {"text": "Tell me about a bug you fixed.", "competency": "debugging", "good_looks_like": "Clear steps and evidence."},
+        {"text": "How old were you when you first wrote code, and how long have you been working?", "competency": "debugging", "good_looks_like": "Gives the years and the path taken."}
+      ]
+    },
+    {
+      "name": "Judgement A",
+      "group": "Judgement",
+      "covers": ["tradeoffs"],
+      "questions": [
+        {"text": "Describe a hard decision you made.", "competency": "tradeoffs"},
+        {"text": "Do you have children, or plans for a family?", "competency": "tradeoffs", "good_looks_like": "No answer is needed here."},
+        {"text": "What did you weigh up?", "competency": "tradeoffs", "good_looks_like": "Good"},
+        {"text": "Walk me through a trade-off you got wrong.", "competency": "explaining", "good_looks_like": "Names the wrong call, the evidence, and the change in rule."},
+        {"text": "What would you change today?", "competency": "tradeoffs", "good_looks_like": "States a change and why it matters."},
+        {"text": "Anything else?", "competency": "tradeoffs", "good_looks_like": "Any further relevant example."}
+      ]
+    },
+    {
+      "name": "Judgement B",
+      "group": "Judgement",
+      "covers": ["tradeoffs"],
+      "questions": [
+        {"text": "Which church or temple do you attend?", "competency": "tradeoffs", "good_looks_like": "Not relevant to the role."},
+        {"text": "Your current salary is what?", "competency": "tradeoffs", "good_looks_like": "Not relevant to the role."},
+        {"text": "Tell me about a decision you stood by.", "competency": "tradeoffs", "good_looks_like": "A specific decision with the reasons given."}
+      ]
+    }
+  ],
+  "debrief": ["Discuss the candidate as a group and agree a final view."]
+}
